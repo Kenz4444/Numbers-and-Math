@@ -27,9 +27,16 @@
 
             //Tasks
             Console.WriteLine();
-            Console.WriteLine("How much money was made working for 8 hours earning $21/hour?");
-            Console.WriteLine(8 * 21);
-            (21).ToString();
+            Console.WriteLine("How much money was made working for 8 hours earning $21/hour? " + (8*21).ToString("C") +(" was made"));
+            Console.WriteLine();
+            Console.WriteLine("One egg will cost " + (6.0 / 12).ToString("C"));
+            Console.WriteLine();    
+            Console.WriteLine("The tax on $79.99 would be " + (79.99*0.13).ToString("C"));
+            Console.WriteLine();
+            Console.WriteLine("There are " + (5 * 12 + 6) * 2.54 + " cm in 5'6\"");
+            
+            
+           
 
 
 
